@@ -1,0 +1,50 @@
+<RCC>
+    <qresource prefix="/iconimg">
+        <file>icons/add1.jpg</file>
+        <file>icons/add2.jpg</file>
+        <file>icons/aircon.jpg</file>
+        <file>icons/battery.jpg</file>
+        <file>icons/cam.jpg</file>
+        <file>icons/close.png</file>
+        <file>icons/dry.jpg</file>
+        <file>icons/emergency.jpg</file>
+        <file>icons/gas.jpg</file>
+        <file>icons/heater.jpg</file>
+        <file>icons/home.jpg</file>
+        <file>icons/light.jpg</file>
+        <file>icons/lock.jpg</file>
+        <file>icons/pause.png</file>
+        <file>icons/pc.jpg</file>
+        <file>icons/phone.jpg</file>
+        <file>icons/power.jpg</file>
+        <file>icons/refresh.jpg</file>
+        <file>icons/refresher.jpg</file>
+        <file>icons/setting.png</file>
+        <file>icons/speaker.jpg</file>
+        <file>icons/temp.jpg</file>
+        <file>icons/tv.jpg</file>
+        <file>icons/warning.jpg</file>
+        <file>icons/washing.jpg</file>
+        <file>icons/watch.jpg</file>
+        <file>icons/water.jpg</file>
+        <file>icons/wifi.jpg</file>
+        <file>icons/background.png</file>
+        <file>icons/white.jpg</file>
+        <file>icons/down.png</file>
+        <file>icons/up.png</file>
+        <file>icons/background2.png</file>
+        <file>icons/logo.png</file>
+        <file>icons/apart_banner.jpg</file>
+        <file>icons/banner.jpg</file>
+        <file>icons/banner.png</file>
+        <file>icons/banner.svg</file>
+        <file>icons/emergency.png</file>
+        <file>icons/escape_plan.jpg</file>
+        <file>icons/fire.jpg</file>
+        <file>icons/map.JPG</file>
+        <file>icons/NIMG.png</file>
+    </qresource>
+    <qresource prefix="/video">
+        <file>video/exit_instruction.mp4</file>
+    </qresource>
+</RCC>
